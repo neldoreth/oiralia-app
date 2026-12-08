@@ -112,15 +112,13 @@
     <h2>Únete a la beta</h2>
     <p>Oiralía está en prueba abierta en TestFlight, la app de Apple para probar versiones antes de su lanzamiento. Tu opinión nos ayuda a pulirla.</p>
     <div class="botones">
-      <a class="boton principal" id="tf-enlace" href="#" hidden>Unirme en TestFlight</a>
-      <a class="boton principal" id="tf-correo" href="mailto:oscarbernabeu@alzis.es?subject=Quiero%20probar%20Oiral%C3%ADa&body=Hola%2C%20quiero%20probar%20la%20beta%20de%20Oiral%C3%ADa.%0A%0AMi%20correo%20de%20Apple%20ID%3A%20%0AMi%20dispositivo%20(iPhone%2C%20iPad%2C%20Mac)%3A%20">Pedir invitación por correo</a>
+      <a class="boton principal" href="https://testflight.apple.com/join/56aMb2P9">Unirme en TestFlight</a>
     </div>
     <ol class="pasos" style="text-align:left;max-width:520px;margin:20px auto 0">
       <li>Instala <a href="https://apps.apple.com/es/app/testflight/id899247664">TestFlight</a> desde la App Store.</li>
       <li>Abre el enlace de invitación desde el dispositivo donde quieras probar Oiralía.</li>
       <li>Pulsa «Aceptar» e «Instalar». Las actualizaciones llegan solas.</li>
     </ol>
-    <p class="pequeno" id="tf-nota">De momento las invitaciones se envían por correo: escríbenos con el correo de tu Apple ID y te respondemos con el enlace.</p>
     <p class="pequeno">Para probar el reloj: app Watch del iPhone → Mi reloj → Apps disponibles → Oiralía.</p>
   </section>
 
@@ -128,7 +126,7 @@
   <details><summary>¿Cuesta algo?</summary><p>La beta es gratuita.</p></details>
   <details><summary>¿Qué necesito?</summary><p>Un iPhone o iPad con iOS 26.1 o posterior, un Mac con macOS 26 o un Apple Watch con watchOS 26, y la sesión de iCloud iniciada.</p></details>
   <details><summary>¿Necesito una cuenta?</summary><p>No. Tus datos viven en tu iCloud.</p></details>
-  <details><summary>¿Cómo cuento un fallo?</summary><p>Desde TestFlight, con una captura («Enviar comentarios»), o por correo a <a href="mailto:oscarbernabeu@alzis.es">oscarbernabeu@alzis.es</a>.</p></details>
+  <details><summary>¿Cómo cuento un fallo?</summary><p>Desde la app TestFlight: abre Oiralía en TestFlight y pulsa «Enviar comentarios beta». Puedes adjuntar una captura de pantalla.</p></details>
   <details><summary>¿Es para mayores de edad?</summary><p>Sí, 18+: la app reproduce cualquier feed, también el contenido explícito.</p></details>
 
   <nav>
@@ -137,15 +135,5 @@
     © 2026 VICENTE COVES E HIJOS SL
   </nav>
 </main>
-<script>
-  // Cuando haya enlace público de TestFlight, ponlo aquí: mostrará el botón directo y ocultará el correo.
-  const TESTFLIGHT_URL = "https://testflight.apple.com/join/56aMb2P9";
-  if (TESTFLIGHT_URL) {
-    const a = document.getElementById("tf-enlace");
-    a.href = TESTFLIGHT_URL; a.hidden = false;
-    document.getElementById("tf-correo").hidden = true;
-    document.getElementById("tf-nota").hidden = true;
-  }
-</script>
 </body>
 </html>
