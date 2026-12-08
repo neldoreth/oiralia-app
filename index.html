@@ -3,48 +3,149 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oiralía · Soporte</title>
-<meta name="description" content="Oiralía, reproductor de podcasts para iPhone, iPad, Mac y Apple Watch. Ayuda y contacto.">
+<title>Oiralía · Podcasts sin silencios ni publicidad</title>
+<meta name="description" content="Oiralía es un reproductor de podcasts para iPhone, iPad, Mac, Apple Watch y CarPlay: elimina silencios, salta la publicidad, guarda momentos y sincroniza todo por iCloud. Únete a la beta en TestFlight.">
+<meta property="og:title" content="Oiralía · Podcasts sin silencios ni publicidad">
+<meta property="og:description" content="Reproductor de podcasts para iPhone, iPad, Mac, Apple Watch y CarPlay. Prueba la beta en TestFlight.">
+<meta property="og:image" content="icono.png">
 <link rel="icon" href="icono.png">
 <link rel="stylesheet" href="estilo.css">
+<style>
+  main.ancha { max-width: 980px; }
+  .hero { text-align: center; padding: 24px 0 8px; }
+  .hero img.logo { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 12px 30px rgba(0,0,0,.18); }
+  .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 18px 0 10px; }
+  .hero p { margin: 0 auto 22px; color: var(--suave); font-size: 1.15rem; max-width: 40ch; }
+  .boton { display: inline-block; padding: 13px 26px; border-radius: 999px; font-weight: 600; text-decoration: none;
+           border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+  .principal { background: var(--acento); color: #fff; }
+  .secundario { background: var(--linea); color: var(--texto); }
+  .botones { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .plataformas { color: var(--suave); font-size: .9rem; margin-top: 14px; }
+  .galeria { display: flex; gap: 16px; overflow-x: auto; padding: 28px 4px 12px; scroll-snap-type: x mandatory; }
+  .galeria img { height: 480px; width: auto; border-radius: 22px; flex: none; scroll-snap-align: center;
+                 box-shadow: 0 10px 28px rgba(0,0,0,.18); background: var(--linea); }
+  .mac { width: 100%; border-radius: 12px; margin-top: 12px; box-shadow: 0 10px 28px rgba(0,0,0,.18); }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 16px; }
+  .tarjeta { background: color-mix(in srgb, var(--linea) 45%, transparent); border: 1px solid var(--linea);
+             border-radius: 16px; padding: 18px 18px 14px; }
+  .tarjeta h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .tarjeta p { margin: 0; color: var(--suave); font-size: .97rem; line-height: 1.5; }
+  .unico { border-color: var(--acento); }
+  ol.pasos { padding-left: 1.2em; } ol.pasos li { margin: .5em 0; }
+  .beta { margin-top: 2.5em; padding: 28px 22px; border-radius: 22px; text-align: center;
+          background: color-mix(in srgb, var(--acento) 10%, var(--fondo)); border: 1px solid var(--linea); }
+  .beta h2 { margin-top: 0; }
+  .beta p { margin-left: auto; margin-right: auto; }
+  .pequeno { color: var(--suave); font-size: .9rem; }
+  details { border-top: 1px solid var(--linea); padding: 12px 0; } details:last-of-type { border-bottom: 1px solid var(--linea); }
+  summary { cursor: pointer; font-weight: 600; } details p { margin: 8px 0 0; color: var(--suave); }
+  [hidden] { display: none !important; }
+</style>
 </head>
 <body>
-<main>
-  <header>
-    <img src="icono.png" alt="">
-    <div>
-      <h1>Oiralía</h1>
-      <p class="sub">Podcasts sin silencios, en el iPhone, el iPad, el Mac y el Apple Watch.</p>
+<main class="ancha">
+
+  <section class="hero">
+    <img class="logo" src="icono.png" alt="Icono de Oiralía">
+    <h1>Podcasts sin silencios,<br>sin publicidad, sin esperas.</h1>
+    <p>Oiralía es un reproductor de podcasts para iPhone, iPad, Mac, Apple Watch y CarPlay. Escucha más en menos tiempo y lleva tu biblioteca contigo.</p>
+    <div class="botones">
+      <a class="boton principal" href="#beta">Probar la beta en TestFlight</a>
+      <a class="boton secundario" href="#caracteristicas">Ver qué hace</a>
     </div>
-  </header>
+    <p class="plataformas">Gratis durante la beta · Requiere iOS 26.1, macOS 26 o watchOS 26</p>
+  </section>
 
-  <h2>Contacto</h2>
-  <p>¿Algo no funciona o echas algo de menos? Escríbenos a <a href="mailto:oscarbernabeu@alzis.es?subject=Oiral%C3%ADa">oscarbernabeu@alzis.es</a>. Si puedes, dinos qué dispositivo y versión del sistema usas.</p>
+  <div class="galeria" aria-label="Capturas de la app">
+    <img src="iphone-inicio.jpg" alt="Inicio de Oiralía en el iPhone" loading="lazy">
+    <img src="iphone-reproductor.jpg" alt="Reproductor de Oiralía" loading="lazy">
+    <img src="iphone-fragmento.jpg" alt="Un fragmento guardado con la chincheta" loading="lazy">
+    <img src="iphone-cola.jpg" alt="La cola «A continuación»" loading="lazy">
+  </div>
 
-  <h2>Preguntas frecuentes</h2>
+  <h2 id="unico">Lo que la hace diferente</h2>
+  <div class="rejilla">
+    <div class="tarjeta unico"><h3>Se salta la publicidad</h3>
+      <p>«Analizar publicidad» detecta los anuncios al principio, al final o en medio del episodio, y los salta solos. Puedes enseñarle tus propias frases («Mis frases») y activar un pitido suave en lugar del anuncio. La detección ocurre en tu dispositivo.</p></div>
+    <div class="tarjeta unico"><h3>Chincheta: guarda el momento</h3>
+      <p>Pulsa la chincheta y Oiralía guarda unos minutos de antes y de después, sin parar lo que suena. Con transcripción, nota y audio para compartir. También con Siri, el botón de Acción, CarPlay o el reloj.</p></div>
+    <div class="tarjeta unico"><h3>Silencios fuera, sin cortes</h3>
+      <p>Elimina las pausas de forma continua, no a trozos, y cambia la velocidad sin alterar el tono. Te enseña cuánto tiempo has ahorrado.</p></div>
+    <div class="tarjeta unico"><h3>Tus estadísticas, de verdad</h3>
+      <p>Calendario de escucha con el desglose por día y por dispositivo, horas escuchadas, silencios ahorrados y publicidad saltada. Todo suma entre tus dispositivos.</p></div>
+    <div class="tarjeta unico"><h3>Sideload</h3>
+      <p>¿Te han pasado un audio por WhatsApp o lo tienes en Archivos? Compártelo con Oiralía y se añade a tu podcast «Sideload», con tus posiciones y tus listas.</p></div>
+    <div class="tarjeta unico"><h3>Sin cuenta, sin rastreo</h3>
+      <p>Todo va en tu iCloud: no hay que registrarse. La app no recoge datos ni te sigue. <a href="privacidad.html">Política de privacidad</a>.</p></div>
+  </div>
 
-  <h3>¿Necesito una cuenta?</h3>
-  <p>No. Oiralía guarda tus suscripciones, posiciones, listas y fragmentos en tu iCloud. Basta con tener la sesión de iCloud iniciada en tus dispositivos.</p>
+  <h2 id="caracteristicas">Características principales</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>Biblioteca</h3>
+      <p>Busca en Apple Podcasts y Podcast Index, añade feeds privados con contraseña, importa y exporta OPML. Cola «A continuación», listas con color y listas inteligentes.</p></div>
+    <div class="tarjeta"><h3>Descargas a tu medida</h3>
+      <p>Solo los episodios nuevos, a la hora que quieras o solo cargando, con caducidad global o por programa y ajustes propios en cada uno (velocidad, voz, saltar inicio y final).</p></div>
+    <div class="tarjeta"><h3>Capítulos y transcripciones</h3>
+      <p>Capítulos del feed o generados en el dispositivo, transcripciones, notas del episodio con marcas de tiempo que saltan al momento.</p></div>
+    <div class="tarjeta"><h3>Apple Intelligence</h3>
+      <p>Resúmenes y capítulos generados en el propio dispositivo, si lo activas (desactivado por defecto).</p></div>
+    <div class="tarjeta"><h3>Todos tus dispositivos</h3>
+      <p>iPhone, iPad, Mac, Apple Watch y CarPlay, sincronizados por iCloud con Handoff. Widgets, Live Activity opcional, Siri y Atajos.</p></div>
+    <div class="tarjeta"><h3>Compartir con el momento exacto</h3>
+      <p>Envía un episodio desde el segundo en que vas. Quien lo abra puede escucharlo en el navegador o en Oiralía.</p></div>
+  </div>
+  <img class="mac" src="mac-inicio.jpg" alt="Oiralía en el Mac" loading="lazy">
 
-  <h3>No se sincroniza entre mis dispositivos</h3>
-  <p>Comprueba que todos usan la misma cuenta de iCloud y que Oiralía tiene iCloud activado (Ajustes → [tu nombre] → iCloud → Ver todo). Los cambios suelen llegar en unos segundos, aunque a veces iCloud tarda un poco más.</p>
+  <h2 id="uso">Cómo se usa</h2>
+  <ol class="pasos">
+    <li><strong>Añade programas.</strong> En Biblioteca, pulsa «+» y busca un podcast, pega su feed o importa tus suscripciones de otra app (OPML).</li>
+    <li><strong>Reproduce.</strong> Toca un episodio. Con la descarga hecha se activan los silencios y la voz mejorada; mientras tanto suena en streaming.</li>
+    <li><strong>Ajusta a tu gusto.</strong> Mantén pulsado el botón de velocidad para fijarla en un programa. En la ficha del programa elige cuándo descargar y si analizar la publicidad.</li>
+    <li><strong>Salta la publicidad.</strong> En un episodio, «Analizar publicidad». Los anuncios se saltan solos la próxima vez.</li>
+    <li><strong>Guarda lo que importa.</strong> Pulsa la chincheta; lo encontrarás en Biblioteca → Fragmentos.</li>
+    <li><strong>Mira tus números.</strong> Toca tu círculo arriba a la derecha para cambiar tu nombre e icono y ver tus estadísticas.</li>
+  </ol>
+  <p>¿Dudas? Mira la <a href="soporte.html">página de ayuda</a>.</p>
 
-  <h3>¿Cómo añado un podcast privado o de pago?</h3>
-  <p>En la Biblioteca, pulsa «+» → «Añadir por URL o feed privado» y pega la dirección del feed. Si el feed pide usuario y contraseña, Oiralía los guarda en tu Llavero de iCloud.</p>
+  <section class="beta" id="beta">
+    <h2>Únete a la beta</h2>
+    <p>Oiralía está en prueba abierta en TestFlight, la app de Apple para probar versiones antes de su lanzamiento. Tu opinión nos ayuda a pulirla.</p>
+    <div class="botones">
+      <a class="boton principal" id="tf-enlace" href="#" hidden>Unirme en TestFlight</a>
+      <a class="boton principal" id="tf-correo" href="mailto:oscarbernabeu@alzis.es?subject=Quiero%20probar%20Oiral%C3%ADa&body=Hola%2C%20quiero%20probar%20la%20beta%20de%20Oiral%C3%ADa.%0A%0AMi%20correo%20de%20Apple%20ID%3A%20%0AMi%20dispositivo%20(iPhone%2C%20iPad%2C%20Mac)%3A%20">Pedir invitación por correo</a>
+    </div>
+    <ol class="pasos" style="text-align:left;max-width:520px;margin:20px auto 0">
+      <li>Instala <a href="https://apps.apple.com/es/app/testflight/id899247664">TestFlight</a> desde la App Store.</li>
+      <li>Abre el enlace de invitación desde el dispositivo donde quieras probar Oiralía.</li>
+      <li>Pulsa «Aceptar» e «Instalar». Las actualizaciones llegan solas.</li>
+    </ol>
+    <p class="pequeno" id="tf-nota">De momento las invitaciones se envían por correo: escríbenos con el correo de tu Apple ID y te respondemos con el enlace.</p>
+    <p class="pequeno">Para probar el reloj: app Watch del iPhone → Mi reloj → Apps disponibles → Oiralía.</p>
+  </section>
 
-  <h3>¿Qué es la chincheta?</h3>
-  <p>Mientras escuchas, la chincheta guarda unos minutos de antes y de después del momento en que la pulsas, sin parar la reproducción. Los encontrarás en Biblioteca → Fragmentos. Puedes pedírselo a Siri («Chincheta en Oiralía») o asignarlo al botón de Acción.</p>
-
-  <h3>La app del reloj no aparece</h3>
-  <p>Abre la app Watch del iPhone → Mi reloj → Apps disponibles, y pulsa «Instalar» junto a Oiralía.</p>
-
-  <h3>¿Puedo llevarme mis suscripciones a otra app?</h3>
-  <p>Sí. En la Biblioteca, pulsa «+» → «Importar / exportar OPML». Desde ahí puedes exportar tus suscripciones o importar las de otra app.</p>
+  <h2>Preguntas rápidas</h2>
+  <details><summary>¿Cuesta algo?</summary><p>La beta es gratuita.</p></details>
+  <details><summary>¿Qué necesito?</summary><p>Un iPhone o iPad con iOS 26.1 o posterior, un Mac con macOS 26 o un Apple Watch con watchOS 26, y la sesión de iCloud iniciada.</p></details>
+  <details><summary>¿Necesito una cuenta?</summary><p>No. Tus datos viven en tu iCloud.</p></details>
+  <details><summary>¿Cómo cuento un fallo?</summary><p>Desde TestFlight, con una captura («Enviar comentarios»), o por correo a <a href="mailto:oscarbernabeu@alzis.es">oscarbernabeu@alzis.es</a>.</p></details>
+  <details><summary>¿Es para mayores de edad?</summary><p>Sí, 18+: la app reproduce cualquier feed, también el contenido explícito.</p></details>
 
   <nav>
+    <a href="soporte.html">Soporte</a>
     <a href="privacidad.html">Política de privacidad</a>
     © 2026 VICENTE COVES E HIJOS SL
   </nav>
 </main>
+<script>
+  // Cuando haya enlace público de TestFlight, ponlo aquí: mostrará el botón directo y ocultará el correo.
+  const TESTFLIGHT_URL = "";
+  if (TESTFLIGHT_URL) {
+    const a = document.getElementById("tf-enlace");
+    a.href = TESTFLIGHT_URL; a.hidden = false;
+    document.getElementById("tf-correo").hidden = true;
+    document.getElementById("tf-nota").hidden = true;
+  }
+</script>
 </body>
 </html>
